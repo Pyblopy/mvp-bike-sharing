@@ -50,4 +50,4 @@ Não é preciso enviar arquivos nem informar credenciais. O notebook lê `data/d
 
 ## Autoria
 
-Base de dados de Hadi Fanaee-T (UCI). A redação e a revisão do código tiveram apoio do Claude (Anthropic). As saídas foram conferidas a partir da execução do notebook.
+Base de dados de Hadi Fanaee-T (UCI). Utilizei o Claude (Anthropic) para escrever uma primeira versão de parte dos textos e para revisar o código. Reescrevi as interpretações, as decisões e as conclusões, e confiro os resultados no notebook. Sou responsável pelo código e pelo conteúdo deste trabalho.
